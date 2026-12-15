@@ -1,0 +1,12 @@
+# Sample Batch Input Script for Mini Shell
+# This script demonstrates sequential command execution, output redirection, and logging.
+
+echo Hello from Mini Shell Batch Script Execution!
+date
+whoami
+help
+history > batch_history.txt
+echo Redirection test successful > batch_output.txt
+invalidcommandxyz
+dir
+exit
